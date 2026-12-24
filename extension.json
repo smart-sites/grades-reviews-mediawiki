@@ -1,0 +1,40 @@
+{
+	"name": "GradesReviews",
+	"version": "1.0.0",
+	"author": [
+		"[https://www.grades.com Grades.com]"
+	],
+	"url": "https://www.mediawiki.org/wiki/Extension:GradesReviews",
+	"descriptionmsg": "gradesreviews-desc",
+	"license-name": "MIT",
+	"type": "parserhook",
+	"requires": {
+		"MediaWiki": ">= 1.39.0"
+	},
+	"MessagesDirs": {
+		"GradesReviews": [
+			"i18n"
+		]
+	},
+	"AutoloadNamespaces": {
+		"GradesCom\\GradesReviewsMediaWiki\\": "src/"
+	},
+	"Hooks": {
+		"ParserFirstCallInit": "GradesCom\\GradesReviewsMediaWiki\\Hooks::onParserFirstCallInit"
+	},
+	"config": {
+		"GradesReviewsWidgetType": {
+			"value": "",
+			"description": "Default widget layout: the data-grades-widget value in the code from Grades.com > Review Widgets, such as carousel."
+		},
+		"GradesReviewsWidgetKey": {
+			"value": "",
+			"description": "Default widget key: the data-key value in that code."
+		},
+		"GradesReviewsWidgetCode": {
+			"value": "",
+			"description": "Or the whole widget code, in place of the two settings above. Only the widget settings are used, never scripts."
+		}
+	},
+	"manifest_version": 2
+}
